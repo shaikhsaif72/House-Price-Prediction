@@ -1,0 +1,309 @@
+Feature Name
+num__MS SubClass
+num__Lot Frontage
+num__Lot Area
+num__Overall Qual
+num__Overall Cond
+num__Year Built
+num__Year Remod/Add
+num__Mas Vnr Area
+num__BsmtFin SF 1
+num__BsmtFin SF 2
+num__Bsmt Unf SF
+num__Total Bsmt SF
+num__1st Flr SF
+num__2nd Flr SF
+num__Low Qual Fin SF
+num__Gr Liv Area
+num__Bsmt Full Bath
+num__Bsmt Half Bath
+num__Full Bath
+num__Half Bath
+num__Bedroom AbvGr
+num__Kitchen AbvGr
+num__TotRms AbvGrd
+num__Fireplaces
+num__Garage Yr Blt
+num__Garage Cars
+num__Garage Area
+num__Wood Deck SF
+num__Open Porch SF
+num__Enclosed Porch
+num__3Ssn Porch
+num__Screen Porch
+num__Pool Area
+num__Misc Val
+num__Mo Sold
+num__Yr Sold
+num__TotalSF
+num__TotalBathrooms
+num__HouseAge
+num__YearsSinceRemodel
+num__IsRemodeled
+num__HasGarage
+num__HasBasement
+num__HasPool
+cat__MS Zoning_A (agr)
+cat__MS Zoning_C (all)
+cat__MS Zoning_FV
+cat__MS Zoning_I (all)
+cat__MS Zoning_RH
+cat__MS Zoning_RL
+cat__MS Zoning_RM
+cat__Street_Grvl
+cat__Street_Pave
+cat__Alley_Grvl
+cat__Alley_Pave
+cat__Lot Shape_IR1
+cat__Lot Shape_IR2
+cat__Lot Shape_IR3
+cat__Lot Shape_Reg
+cat__Land Contour_Bnk
+cat__Land Contour_HLS
+cat__Land Contour_Low
+cat__Land Contour_Lvl
+cat__Utilities_AllPub
+cat__Utilities_NoSeWa
+cat__Utilities_NoSewr
+cat__Lot Config_Corner
+cat__Lot Config_CulDSac
+cat__Lot Config_FR2
+cat__Lot Config_FR3
+cat__Lot Config_Inside
+cat__Land Slope_Gtl
+cat__Land Slope_Mod
+cat__Land Slope_Sev
+cat__Neighborhood_Blmngtn
+cat__Neighborhood_Blueste
+cat__Neighborhood_BrDale
+cat__Neighborhood_BrkSide
+cat__Neighborhood_ClearCr
+cat__Neighborhood_CollgCr
+cat__Neighborhood_Crawfor
+cat__Neighborhood_Edwards
+cat__Neighborhood_Gilbert
+cat__Neighborhood_Greens
+cat__Neighborhood_GrnHill
+cat__Neighborhood_IDOTRR
+cat__Neighborhood_Landmrk
+cat__Neighborhood_MeadowV
+cat__Neighborhood_Mitchel
+cat__Neighborhood_NAmes
+cat__Neighborhood_NPkVill
+cat__Neighborhood_NWAmes
+cat__Neighborhood_NoRidge
+cat__Neighborhood_NridgHt
+cat__Neighborhood_OldTown
+cat__Neighborhood_SWISU
+cat__Neighborhood_Sawyer
+cat__Neighborhood_SawyerW
+cat__Neighborhood_Somerst
+cat__Neighborhood_StoneBr
+cat__Neighborhood_Timber
+cat__Neighborhood_Veenker
+cat__Condition 1_Artery
+cat__Condition 1_Feedr
+cat__Condition 1_Norm
+cat__Condition 1_PosA
+cat__Condition 1_PosN
+cat__Condition 1_RRAe
+cat__Condition 1_RRAn
+cat__Condition 1_RRNe
+cat__Condition 1_RRNn
+cat__Condition 2_Artery
+cat__Condition 2_Feedr
+cat__Condition 2_Norm
+cat__Condition 2_PosA
+cat__Condition 2_PosN
+cat__Condition 2_RRAe
+cat__Condition 2_RRAn
+cat__Condition 2_RRNn
+cat__Bldg Type_1Fam
+cat__Bldg Type_2fmCon
+cat__Bldg Type_Duplex
+cat__Bldg Type_Twnhs
+cat__Bldg Type_TwnhsE
+cat__House Style_1.5Fin
+cat__House Style_1.5Unf
+cat__House Style_1Story
+cat__House Style_2.5Fin
+cat__House Style_2.5Unf
+cat__House Style_2Story
+cat__House Style_SFoyer
+cat__House Style_SLvl
+cat__Roof Style_Flat
+cat__Roof Style_Gable
+cat__Roof Style_Gambrel
+cat__Roof Style_Hip
+cat__Roof Style_Mansard
+cat__Roof Style_Shed
+cat__Roof Matl_ClyTile
+cat__Roof Matl_CompShg
+cat__Roof Matl_Membran
+cat__Roof Matl_Metal
+cat__Roof Matl_Roll
+cat__Roof Matl_Tar&Grv
+cat__Roof Matl_WdShake
+cat__Roof Matl_WdShngl
+cat__Exterior 1st_AsbShng
+cat__Exterior 1st_AsphShn
+cat__Exterior 1st_BrkComm
+cat__Exterior 1st_BrkFace
+cat__Exterior 1st_CBlock
+cat__Exterior 1st_CemntBd
+cat__Exterior 1st_HdBoard
+cat__Exterior 1st_ImStucc
+cat__Exterior 1st_MetalSd
+cat__Exterior 1st_Plywood
+cat__Exterior 1st_PreCast
+cat__Exterior 1st_Stone
+cat__Exterior 1st_Stucco
+cat__Exterior 1st_VinylSd
+cat__Exterior 1st_Wd Sdng
+cat__Exterior 1st_WdShing
+cat__Exterior 2nd_AsbShng
+cat__Exterior 2nd_AsphShn
+cat__Exterior 2nd_Brk Cmn
+cat__Exterior 2nd_BrkFace
+cat__Exterior 2nd_CBlock
+cat__Exterior 2nd_CmentBd
+cat__Exterior 2nd_HdBoard
+cat__Exterior 2nd_ImStucc
+cat__Exterior 2nd_MetalSd
+cat__Exterior 2nd_Plywood
+cat__Exterior 2nd_PreCast
+cat__Exterior 2nd_Stone
+cat__Exterior 2nd_Stucco
+cat__Exterior 2nd_VinylSd
+cat__Exterior 2nd_Wd Sdng
+cat__Exterior 2nd_Wd Shng
+cat__Mas Vnr Type_BrkCmn
+cat__Mas Vnr Type_BrkFace
+cat__Mas Vnr Type_CBlock
+cat__Mas Vnr Type_Stone
+cat__Exter Qual_Ex
+cat__Exter Qual_Fa
+cat__Exter Qual_Gd
+cat__Exter Qual_TA
+cat__Exter Cond_Ex
+cat__Exter Cond_Fa
+cat__Exter Cond_Gd
+cat__Exter Cond_Po
+cat__Exter Cond_TA
+cat__Foundation_BrkTil
+cat__Foundation_CBlock
+cat__Foundation_PConc
+cat__Foundation_Slab
+cat__Foundation_Stone
+cat__Foundation_Wood
+cat__Bsmt Qual_Ex
+cat__Bsmt Qual_Fa
+cat__Bsmt Qual_Gd
+cat__Bsmt Qual_Po
+cat__Bsmt Qual_TA
+cat__Bsmt Cond_Ex
+cat__Bsmt Cond_Fa
+cat__Bsmt Cond_Gd
+cat__Bsmt Cond_Po
+cat__Bsmt Cond_TA
+cat__Bsmt Exposure_Av
+cat__Bsmt Exposure_Gd
+cat__Bsmt Exposure_Mn
+cat__Bsmt Exposure_No
+cat__BsmtFin Type 1_ALQ
+cat__BsmtFin Type 1_BLQ
+cat__BsmtFin Type 1_GLQ
+cat__BsmtFin Type 1_LwQ
+cat__BsmtFin Type 1_Rec
+cat__BsmtFin Type 1_Unf
+cat__BsmtFin Type 2_ALQ
+cat__BsmtFin Type 2_BLQ
+cat__BsmtFin Type 2_GLQ
+cat__BsmtFin Type 2_LwQ
+cat__BsmtFin Type 2_Rec
+cat__BsmtFin Type 2_Unf
+cat__Heating_Floor
+cat__Heating_GasA
+cat__Heating_GasW
+cat__Heating_Grav
+cat__Heating_OthW
+cat__Heating_Wall
+cat__Heating QC_Ex
+cat__Heating QC_Fa
+cat__Heating QC_Gd
+cat__Heating QC_Po
+cat__Heating QC_TA
+cat__Central Air_N
+cat__Central Air_Y
+cat__Electrical_FuseA
+cat__Electrical_FuseF
+cat__Electrical_FuseP
+cat__Electrical_Mix
+cat__Electrical_SBrkr
+cat__Kitchen Qual_Ex
+cat__Kitchen Qual_Fa
+cat__Kitchen Qual_Gd
+cat__Kitchen Qual_TA
+cat__Functional_Maj1
+cat__Functional_Maj2
+cat__Functional_Min1
+cat__Functional_Min2
+cat__Functional_Mod
+cat__Functional_Sal
+cat__Functional_Sev
+cat__Functional_Typ
+cat__Fireplace Qu_Ex
+cat__Fireplace Qu_Fa
+cat__Fireplace Qu_Gd
+cat__Fireplace Qu_Po
+cat__Fireplace Qu_TA
+cat__Garage Type_2Types
+cat__Garage Type_Attchd
+cat__Garage Type_Basment
+cat__Garage Type_BuiltIn
+cat__Garage Type_CarPort
+cat__Garage Type_Detchd
+cat__Garage Finish_Fin
+cat__Garage Finish_RFn
+cat__Garage Finish_Unf
+cat__Garage Qual_Ex
+cat__Garage Qual_Fa
+cat__Garage Qual_Gd
+cat__Garage Qual_Po
+cat__Garage Qual_TA
+cat__Garage Cond_Ex
+cat__Garage Cond_Fa
+cat__Garage Cond_Gd
+cat__Garage Cond_Po
+cat__Garage Cond_TA
+cat__Paved Drive_N
+cat__Paved Drive_P
+cat__Paved Drive_Y
+cat__Pool QC_Ex
+cat__Pool QC_Fa
+cat__Pool QC_Gd
+cat__Pool QC_TA
+cat__Fence_GdPrv
+cat__Fence_GdWo
+cat__Fence_MnPrv
+cat__Fence_MnWw
+cat__Misc Feature_Elev
+cat__Misc Feature_Gar2
+cat__Misc Feature_Othr
+cat__Misc Feature_Shed
+cat__Sale Type_COD
+cat__Sale Type_CWD
+cat__Sale Type_Con
+cat__Sale Type_ConLD
+cat__Sale Type_ConLI
+cat__Sale Type_ConLw
+cat__Sale Type_New
+cat__Sale Type_Oth
+cat__Sale Type_VWD
+cat__Sale Type_WD 
+cat__Sale Condition_Abnorml
+cat__Sale Condition_AdjLand
+cat__Sale Condition_Alloca
+cat__Sale Condition_Family
+cat__Sale Condition_Normal
+cat__Sale Condition_Partial

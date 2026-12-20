@@ -1,0 +1,59 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Virtual Environment
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+*.code-workspace
+
+# ==============================
+# Environment Variables
+# ==============================
+.env
+.env.*
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# Temporary Files
+# ==============================
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Machine Learning Artifacts
+# ==============================
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# ==============================
+# Dataset Files (if not intended for GitHub)
+# ==============================
+# Uncomment if you don't want to upload datasets
+# dataset/
+# data/
